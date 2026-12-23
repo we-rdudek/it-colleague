@@ -6,13 +6,13 @@ AI makes it easy to build something that works, but not something that is safe, 
 
 ## Quick start
 
-Paste this into Claude Code:
+Create an empty folder for your tool, open Claude Code in it, and paste:
 
 ```text
 Set up it-colleague by following https://raw.githubusercontent.com/we-rdudek/it-colleague/main/setup/INSTALL.md
 ```
 
-Paste it again later to update.
+it-colleague is installed into that folder only; other folders and sessions are not affected. Do this once for each new tool, and paste the line again in a tool's folder to update it.
 
 ## How it works
 
@@ -23,7 +23,7 @@ Paste it again later to update.
 
 ## Contents
 
-- `instructions/SYSTEM_INSTRUCTIONS.md`: the assistant's role, the two axes, the guardrails and the slice-by-slice way of working. Loaded in every conversation.
+- `instructions/SYSTEM_INSTRUCTIONS.md`: the assistant's role, the two axes, the guardrails and the slice-by-slice way of working. Loaded in every session in the tool's folder.
 - `skills/`: knowledge the assistant loads by itself when a topic comes up. People do not need to know their names.
   - `data`: the colour signal, pseudonymisation, red data incidents, fake test data, where data goes, backups.
   - `secrets-and-access`: keys and passwords, login versus permission, work accounts and leavers.
